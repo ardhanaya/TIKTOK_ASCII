@@ -1,0 +1,13 @@
+# Core dependencies
+pillow>=10.0.0    # For image processing (PIL)
+numpy>=1.24.0     # For array operations and math
+PyQt5>=5.15.0     # For GUI viewer (or PySide6)
+PyQtWebEngine>=5.15.0  # For web view component
+pyyaml>=6.0.0     # For configuration management
+colorama>=0.4.6   # For ANSI color in Windows terminal
+
+# Note: Either PyQt5 or PySide6 is required for the viewer
+
+# Dependencies used by the typer recording helper
+pywinauto>=0.6.9
+pyperclip>=1.8.2

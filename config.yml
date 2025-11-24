@@ -1,0 +1,55 @@
+# ASCII Art Generator and Viewer Configuration
+
+# Image to ASCII Conversion Settings
+image:
+  # Character set for ASCII art generation
+  chars: " .:-=+*#%@"
+  # Width of the ASCII art output
+  width: 100
+  # Scale factor for brightness
+  brightness_factor: 1.0
+  # Invert colors (true/false)
+  invert: false
+
+# HTML Output Settings
+html:
+  # Background color
+  background_color: "#000000"
+  # Text color
+  text_color: "#FFFFFF"
+  # Font family for ASCII art
+  font_family: "Courier New"
+  # Animation type (none, fade-in, slide-in)
+  animation: "fade-in"
+  # Center content (true/false)
+  center_content: true
+  # Container padding (in pixels)
+  padding: 20
+
+# Viewer Settings
+viewer:
+  # Target window size untuk TikTok/OBS recording (seluruh ASCII art harus muat)
+  # Format TikTok vertical: 1080x1920 (9:16)
+  # Format TikTok landscape: 1920x1080 (16:9)
+  # Custom size: 300x250
+  scale_percent: 90
+
+  target_window:
+    width: 300
+    height: 250
+  # Initial window size (fallback)
+  window:
+    width: 300
+    height: 600
+  # Minimum window size
+  min_window:
+    width: 300
+    height: 300
+  # Auto-resize window to content (true/false)
+  auto_resize: true
+  # Maintain aspect ratio (true/false)
+  maintain_aspect_ratio: true
+  # Auto-scale font untuk muat seluruh konten (true/false)
+  auto_scale_font: true
+  # Window title
+  title: "ASCII Art Viewer"

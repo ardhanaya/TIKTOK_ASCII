@@ -1,0 +1,8 @@
+# Development tools
+pytest>=7.4.0     # untuk testing
+black>=23.7.0     # untuk code formatting
+flake8>=6.1.0     # untuk linting
+mypy>=1.5.1       # untuk type checking
+pre-commit>=3.3.3 # untuk git hooks
+isort>=5.12.0     # untuk import sorting
+ipython>=8.12.0   # untuk interactive development
